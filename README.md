@@ -26,3 +26,6 @@ Currently a first-year university student diving deep into **python** backend sy
 
 ### ⚡ Fun Fact
 Automating everything and learning how systems really work
+
+### Contacts
+* GitHub: @newi-dev
