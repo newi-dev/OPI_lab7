@@ -1,7 +1,7 @@
 # Hi, i'm ilia 👋
 
 ### 🚀 Backend developer in the making
-Currently finishing 11th grade and diving deep into **python** backend systems
+Currently a first-year university student diving deep into **python** backend systems
 
 ---
 
