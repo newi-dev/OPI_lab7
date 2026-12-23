@@ -29,12 +29,3 @@ Automating everything and learning how systems really work
 
 ### Contacts
 * GitHub: @newi-dev
-
-### Contacts
-* GitHub: @newi-dev
-
-### Contacts
-* GitHub: @newi-dev
-
-### Contacts
-* GitHub: @newi-dev
